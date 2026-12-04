@@ -1,0 +1,7 @@
+printer,tray,paper_size,paper_remaining_percent
+HP-Lab-01,Tray 1,A4,5
+HP-Lab-01,Tray 2,A3,60
+Canon-Front-02,Tray 1,A4,0
+Canon-Front-02,Tray 2,A4,45
+Epson-Store-03,Tray 1,A4,15
+Epson-Store-03,Tray 2,Letter,80
